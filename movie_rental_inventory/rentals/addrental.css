@@ -1,0 +1,103 @@
+*{
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+body {
+  background-color: #171725;
+  color: #fcfcfc;
+  margin: 50px;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(125, 174, 225, 0.2);
+} 
+.form{
+  background-color: #12123694;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(218, 201, 201, 0.1);
+  padding: 20px 30px;
+  border-radius: 20px;
+  margin-left: 30%;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 8px rgba(125, 174, 225, 0.2);
+  width: 35%;
+}
+fieldset{
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 0px;
+}
+input[type=text]{
+  background: rgb(255, 255, 255);
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  margin: 7px;
+  outline: none;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  width: 90%;
+  font-size: 15px;
+}
+input[type=text]:focus{
+  box-shadow: 0 4px 8px rgba(14, 41, 116, 0.5);
+  border: 1px solid rgba(9, 19, 46, 0.5);
+  font-size: 18px;
+}
+input[type=date]{
+  background: rgb(255, 255, 255);
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  margin: 7px;
+  outline: none;
+  border: none;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  width: 90%;
+  font-size: 15px;
+}
+input[type=file]::file-selector-button{
+  background: rgb(255, 255, 255);
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  border-radius: 10px;
+  padding: 5px;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  margin: 7px;
+  outline: none;
+  border: none;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  width: 50%;
+  font-size: 15px;
+}
+
+select{
+  background: rgb(255, 255, 255);
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  margin: 7px;
+  outline: none;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  width: 95%;
+  font-size: 15px;
+}
+button{
+  padding: 20px 0;
+  background-color: hsla(198, 95%, 47%, 0.773);
+  border: none;
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  color: white;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 8px rgba(28, 82, 232, 0.2);
+  padding: 10px 20px;
+  margin: 20px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+button:hover{
+  background-color: rgb(189, 95, 95);
+}

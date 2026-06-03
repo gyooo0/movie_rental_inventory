@@ -1,0 +1,177 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  display: flex;
+  background-color: #0e0e1a;
+  color: #fff;
+  height: 100vh;
+}
+
+/* Sidebar parr */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0; 
+  overflow-x: hidden;
+  background-color: #1a1a2e; 
+  transition: width 0.3s ease; 
+}
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #BF092F;
+  font-family: 'Bevan', cursive;
+  cursor: default;
+}
+
+.sidebar a {
+  display: block;
+  width: 95%;
+  padding: 12px 15px;
+  padding-left: 5px;
+  margin-left: 20px;
+  margin: 8px 0;
+  color: #e4e4e7;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  margin: 8px auto;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transform: translateX(2px);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+}
+.opensidebar{
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 20px;
+  font-size: 20px;
+  cursor: pointer;
+
+}
+.opensidebar:hover{
+  background-color: #18184f8d;
+}
+.closesidebar{
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.closesidebar:hover{
+  background-color: #18184f8d;
+}
+.topbar{
+  display: flex;
+  align-items: center;
+}
+.logo img {
+  width: 35px;
+  vertical-align: -4px;
+}
+
+/* laman */
+.main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e1e3a;
+  border-radius: 15px;
+}
+
+td {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 15px;
+  padding-right: 15px;
+  text-align: left;
+}
+
+th {
+  background-color: #232346;
+  color: #f9f9f9;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 15px;
+  padding-right: 15px;
+  text-align: left;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #181830;
+}
+.actions button {
+  padding-top: 6px;
+  padding-right: 12px;
+  padding-bottom: 6px;
+  padding-left: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.edit {
+  background-color: #ff4b2b;
+  margin-right: 5px;
+}
+
+.delete {
+  background-color: #ff416c;
+}
+
+.add {
+  background-color: #ff4b2b;
+  border: none;
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 10px;
+}
+
+.add-btn:hover {
+  background-color: #ff6f61;
+}
+
+
+.logout {
+  background-color: #BF092F;
+  border: none;
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 10px;
+  cursor: pointer;
+  margin-left: 500px;
+}
