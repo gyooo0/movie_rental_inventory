@@ -5,7 +5,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $username = $_POST['User_name'] ?? '';
     $password = $_POST['Pass_input'] ?? '';
   }
-
+//sample database 
 $host = "localhost";           
 $dbname = "movieproject";     
 $user = "postgres";            
